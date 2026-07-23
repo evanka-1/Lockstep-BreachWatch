@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="How AI SOC platforms address the widening gap between what security teams detect and what they can investigate in time." />
+    <title>The Detection Gap Has a Fix: AI SOC — BreachWatch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="/" aria-label="BreachWatch home"><span class="brand-mark" aria-hidden="true"></span><span>BreachWatch</span></a>
+        <a class="back-link" href="/"><span aria-hidden="true">←</span> All articles</a>
+      </header>
+
+      <main>
+        <header class="article-header">
+          <p class="article-kicker">Field note 02</p>
+          <div class="article-heading">
+            <h1>The Detection Gap Has a Fix: AI SOC</h1>
+            <div class="article-byline">
+              <span>Evanka Parekh, Gourav Nagar</span>
+              <time datetime="2026-07-23">July 23, 2026</time>
+            </div>
+          </div>
+        </header>
+
+        <div class="article-layout">
+          <span class="article-number" aria-hidden="true">02</span>
+          <article class="article-body">
+            <p>There is a version of security operations that works really well on paper. A team monitors the environment around the clock, investigates every alert, catches threats early, and responds before damage is done. That version exists at a handful of well-resourced organizations with mature programs and deep budgets. For most companies, the reality is a little more complicated.</p>
+            <p>The average SOC team receives thousands of alerts a day, a significant portion of which are false positives. Studies suggest analysts work through fewer than half of their alerts in a given shift. That is not a failure of effort. It is a math problem. The volume of signals that modern environments generate has simply outpaced the human capacity to process them, and the global shortage of qualified security analysts, currently estimated at around 4 million unfilled positions, makes hiring toward the problem an increasingly difficult path.</p>
+            <p>What makes the gap consequential is how attackers have adapted to it. The most effective intrusions today tend to be slow and quiet by design. Small, deliberate movements through an environment. Activity calibrated to stay below detection thresholds. Dwell times that stretch into weeks or months, buying time to map the network, harvest credentials, and stage data before anyone connects the dots. Speed is not always the attacker's advantage. Patience sometimes is.</p>
+            <p>AI SOC platforms are one response to this dynamic. Rather than routing every alert to a human analyst and waiting, these systems investigate autonomously, correlating signals across the environment and taking initial containment steps without a queue in between. AI MNDR extends this further, offering organizations a fully outsourced, AI-native security operations function for those who cannot build one in-house. Both approaches are growing quickly, and for good reason.</p>
+
+            <div class="article-break" aria-hidden="true"><span></span></div>
+
+            <p>The Conduent breach is worth understanding in this context, not because it was uniquely dramatic, but because it was almost ordinary.</p>
+            <p>Conduent operates quietly in the background of a lot of American public life. State benefit programs, health insurance administration, payroll processing for large employers. Most of the people whose data was ultimately affected had never heard the name. They interacted with Conduent indirectly, through the state agency that administered their Medicaid, or the insurer that handled their claims.</p>
+            <p>Attackers entered Conduent's environment in October 2024 and were not discovered until January 2025, 84 days later. In that window, the SafePay ransomware group moved through the network methodically, escalating privileges and exfiltrating approximately 8 terabytes of data: Social Security numbers, medical records, health insurance details, the kind of permanent identifiers that cannot be rotated or reissued. By the time the breach surfaced, the data had long since left the building. Notification letters reached victims nearly a year after discovery. Texas reported 15.4 million affected residents. Oregon added 10.5 million more.</p>
+            <p>What is worth sitting with is that 84 days is not an especially long dwell time by industry standards. IBM's research puts the global mean time to identify a breach at 181 days. Conduent actually fell on the faster end of a slow distribution. The breach grew to the scale it did not because of an exotic attack vector or a novel technique, but because undetected access, given enough time, tends to become very expensive.</p>
+
+            <div class="article-break" aria-hidden="true"><span></span></div>
+
+            <p>At Lockstep, Joon is a company we have been following closely and feel genuinely good about.</p>
+            <p>Joon is building in the AI SOC and managed defense space around a straightforward but meaningful idea: security operations should be a continuously self-improving system, not a function that depends on human throughput to keep pace. Its agentic platform learns an organization's environment, operates the security tooling, and runs defense on an ongoing basis without the queue accumulation that makes slow-moving intrusions so hard to catch. New exposures, whether a fresh CVE, a misconfiguration, or an anomalous behavior pattern, are instrumented and monitored as they appear. Alerts are investigated without delay. Defenses are validated against real attack scenarios continuously, rather than assumed to be working until something goes wrong.</p>
+            <p>The economic model is also worth noting. Traditional security operations tend to scale linearly: more complexity requires more people. Joon is built so that growth in assets, alerts, and environmental complexity does not require proportional increases in headcount or spend. For organizations that need enterprise-grade security operations without an enterprise-grade security budget, that changes the conversation meaningfully.</p>
+            <p>The problem Joon is addressing is well understood, well documented, and not getting smaller. We think the framing is right and the timing is good, and we are paying close attention.</p>
+
+            <div class="article-break" aria-hidden="true"><span></span></div>
+
+            <p>To sum it up: the challenge in security operations is less about what organizations can detect and more about whether they can act on it quickly enough and consistently enough to matter. The AI-native approach addresses that gap directly by removing the human throughput ceiling and turning defense into something the system runs continuously rather than something teams react to in shifts. That shift is where we think the most important progress in this space is happening right now.</p>
+          </article>
+
+          <aside class="sources" aria-labelledby="sources-title">
+            <h2 class="sources-title" id="sources-title">Sources</h2>
+            <ol class="source-list">
+              <li><a href="https://www.securityweek.com/millions-impacted-by-conduent-data-breach/" target="_blank" rel="noreferrer" data-domain="securityweek.com">Millions Impacted by Conduent Data Breach</a></li>
+              <li><a href="https://finance.yahoo.com/news/conduent-data-breach-exposed-25-210631162.html" target="_blank" rel="noreferrer" data-domain="finance.yahoo.com">Conduent Data Breach Exposed Millions</a></li>
+              <li><a href="https://www.scworld.com/brief/more-than-25m-compromised-by-conduent-hack" target="_blank" rel="noreferrer" data-domain="scworld.com">More Than 25M Compromised</a></li>
+              <li><a href="https://www.malwarebytes.com/blog/news/2025/10/ransomware-gang-claims-conduent-breach-what-you-should-watch-for-next" target="_blank" rel="noreferrer" data-domain="malwarebytes.com">Ransomware Gang Claims Conduent Breach</a></li>
+              <li><a href="https://www.hipaajournal.com/conduent-business-solutions-data-breach/" target="_blank" rel="noreferrer" data-domain="hipaajournal.com">Conduent Business Solutions Data Breach</a></li>
+            </ol>
+          </aside>
+        </div>
+      </main>
+
+      <footer class="site-footer"><p>Independent cybersecurity analysis from Lockstep Ventures.</p><span>© 2026 BreachWatch</span></footer>
+    </div>
+  </body>
+</html>

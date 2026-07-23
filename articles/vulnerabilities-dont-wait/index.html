@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Why modern vulnerability management must move beyond findings and carry the highest-risk issues through remediation." />
+    <title>Vulnerabilities Don’t Wait And Neither Should Your Defense — BreachWatch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="/" aria-label="BreachWatch home"><span class="brand-mark" aria-hidden="true"></span><span>BreachWatch</span></a>
+        <a class="back-link" href="/"><span aria-hidden="true">←</span> All articles</a>
+      </header>
+
+      <main>
+        <header class="article-header">
+          <p class="article-kicker">Field note 01</p>
+          <div class="article-heading">
+            <h1>Vulnerabilities Don’t Wait And Neither Should Your Defense</h1>
+            <div class="article-byline">
+              <span>Evanka Parekh, Gourav Nagar</span>
+              <time datetime="2026-07-23">July 23, 2026</time>
+            </div>
+          </div>
+        </header>
+
+        <div class="article-layout">
+          <span class="article-number" aria-hidden="true">01</span>
+          <article class="article-body">
+            <p>Here is the central paradox of modern vulnerability management. Security scanners are very good at finding problems. They will happily hand you a list of thousands of vulnerabilities across your environment, which is a number designed to make anyone's stomach drop. A number that big sounds like the whole problem, but it isn't. Identifying 10,000 vulnerabilities does not mean an organization has to fix all 10,000 of them. What matters is context: how exploitable is each one, what does it actually expose, and whether compensating controls, like network segmentation, strict access policies, or monitoring, already reduce the real-world risk. A scanner that cannot tell the difference between a vulnerability buried behind three layers of defense and one sitting wide open on the internet is not actually doing the hard part of the job. It is doing the easy part very loudly.</p>
+            <p>Some platforms go a step further and surface which vulnerabilities are trending in the wild, which is genuinely useful, credit where it's due. But trending data is not the same as a workflow. Knowing that a flaw is being actively exploited elsewhere doesn't tell a security team who owns the affected system, what the remediation steps are, or how to track the fix to completion. It's the cybersecurity version of a weather app that tells you it's raining without mentioning where you left your umbrella.</p>
+            <p>So security teams spend their days doing exactly what no one with a computer science degree dreamed about doing: triaging spreadsheets, chasing down engineers, and writing the same ticket for the same unpatched library for the third quarter in a row. Somewhere out there is a Jira ticket older than some of the interns assigned to close it.</p>
+            <p>AI-native platforms are attacking this problem from first principles. Rather than spitting out a ranked list and calling it a day, the new generation of tools ingests environmental context, understands what assets are actually exposed, factors in business impact, and coordinates remediation across security, IT, and engineering teams. The goal is not a better report. Nobody has ever framed a great report and hung it on the wall. The goal is fewer vulnerabilities in production, faster, with less human intervention at every step. That's the bar, and it's about time someone cleared it.</p>
+
+            <div class="article-break" aria-hidden="true"><span></span></div>
+
+            <p>If there was a single event in 2026 that crystallized why all of this matters, it was the attack on Stryker on March 11. A Fortune 500 medical technology manufacturer with $25 billion in revenue and 56,000 employees across 61 countries. A company with a security program, certifications, and by any reasonable definition, a sophisticated enterprise. The kind of company you'd assume has this figured out.</p>
+            <p>On the morning of March 11, employees across 79 countries turned on their computers and found them blank. The Iranian hacktivist group Handala had obtained administrator-level access to Stryker's Microsoft Intune environment and used it to remotely wipe an estimated 80,000 devices. Laptops. Corporate phones. Personal devices enrolled in the BYOD program. Gone. Somewhere, an IT department's worst nightmare became someone's actual Tuesday.</p>
+            <p>There was no ransomware, no malware in the traditional sense. The attackers used Stryker's own administrative tools as a weapon. They did not break in. They logged in, with credentials harvested through a months-long infostealer campaign. Device replacement costs alone are estimated between $24 and $40 million. Hospitals delayed surgical procedures. The company filed an SEC 8-K the same morning. Not exactly the kind of headline that makes a Tuesday morning easier.</p>
+            <p>The lesson is not "spend more on firewalls." It is that modern attacks exploit identity, trust, and administrative access. The vulnerability was a credential sitting in an infostealer log for months, undetected, waiting. Static defenses are not enough, and at this point, I'd argue they never really were.</p>
+
+            <div class="article-break" aria-hidden="true"><span></span></div>
+
+            <p>At Lockstep, a company we are genuinely excited about is Cogent Security. To be specific about what that means: Cogent is built to take an organization's full list of identified vulnerabilities and do the part that scanners leave undone, which, based on everything above, is most of the actual job. Its AI agents pull context from across the environment, weigh exploitability and exposure rather than raw severity scores alone, account for existing compensating controls, and route the real priorities into a remediation workflow that security, IT, and engineering teams can actually act on, with execution handled directly in many cases. The platform is built to close the gap between a 10,000-item report and the three or four issues that genuinely put an organization at risk, then carry those through to a fix instead of leaving it as someone's problem for next quarter.</p>
+            <p>The problem they are solving, the gap between identifying vulnerabilities and actually closing them, is real, urgent, and growing, and in my opinion it is the most interesting problem in this entire vertical. Detection has been solved for years, while follow-through hasn't. The Stryker attack was not the last of its kind, and the future of vulnerability management is ours to shape.</p>
+
+            <div class="article-break" aria-hidden="true"><span></span></div>
+
+            <p>In the world of vulnerability management, scanners are good at finding vulnerabilities and bad at telling teams what to do about them, which leaves most organizations buried in findings they never get around to fixing. What makes the AI-native approach different is that it doesn't just surface risk, it closes the loop by carrying findings all the way through to a completed fix. The companies worth watching in this space, Cogent included, are the ones focused on closing that gap, moving from a list of problems to an actual, completed fix.</p>
+          </article>
+
+          <aside class="sources" aria-labelledby="sources-title">
+            <h2 class="sources-title" id="sources-title">Sources</h2>
+            <ol class="source-list">
+              <li><a href="https://www.sentinelone.com/cybersecurity-101/endpoint-security/mdr-vs-soc/" target="_blank" rel="noreferrer" data-domain="sentinelone.com">MDR vs. SOC</a></li>
+              <li><a href="https://www.hipaajournal.com/stryker-cyberattack-iran/" target="_blank" rel="noreferrer" data-domain="hipaajournal.com">Stryker Cyberattack</a></li>
+              <li><a href="https://go.crowdstrike.com/2026-global-threat-report" target="_blank" rel="noreferrer" data-domain="crowdstrike.com">2026 Global Threat Report</a></li>
+              <li><a href="https://joon.co/" target="_blank" rel="noreferrer" data-domain="joon.co">Joon</a></li>
+              <li><a href="https://www.cogent.com/company/vision" target="_blank" rel="noreferrer" data-domain="cogent.com">Cogent Vision</a></li>
+              <li><a href="https://www.meegle.com/en_us/topics/ticketing-system/ticketing-system-for-cybersecurity" target="_blank" rel="noreferrer" data-domain="meegle.com">Ticketing Systems for Cybersecurity</a></li>
+            </ol>
+          </aside>
+        </div>
+      </main>
+
+      <footer class="site-footer"><p>Independent cybersecurity analysis from Lockstep Ventures.</p><span>© 2026 BreachWatch</span></footer>
+    </div>
+  </body>
+</html>
