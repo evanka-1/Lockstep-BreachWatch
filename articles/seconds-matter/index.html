@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Why instant, automated response is replacing the traditional wait-and-escalate model in enterprise security." />
+    <title>Seconds Matter: How Instant Response Is Replacing the Wait-and-Escalate Model — BreachWatch</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="/" aria-label="BreachWatch home"><span class="brand-mark" aria-hidden="true"></span><span>BreachWatch</span></a>
+        <a class="back-link" href="/"><span aria-hidden="true">←</span> All articles</a>
+      </header>
+
+      <main>
+        <header class="article-header">
+          <p class="article-kicker">Field note 03</p>
+          <div class="article-heading">
+            <h1>Seconds Matter: How Instant Response Is Replacing the Wait-and-Escalate Model</h1>
+            <div class="article-byline">
+              <span>Evanka Parekh, Gourav Nagar</span>
+              <time datetime="2026-07-23">July 23, 2026</time>
+            </div>
+          </div>
+        </header>
+
+        <div class="article-layout">
+          <span class="article-number" aria-hidden="true">03</span>
+          <article class="article-body">
+            <p>For most of the history of enterprise security, the response side of the equation has been treated as something that happens after detection. You see something suspicious, you open a ticket, you escalate it, someone investigates, and eventually, if everything goes according to the process, a human makes a call about what to do next. The assumption baked into that model is that there is time. Time to escalate. Time to investigate. Time to decide.</p>
+            <p>That assumption is getting harder to justify.</p>
+            <p>The median time from initial access to confirmed data exfiltration is now 48 minutes. Ransomware groups have engineered their operations around that window. They move fast by design, because they know that most organizations are not built to contain a threat in under an hour. The traditional incident response model, with its handoffs and queues and human approvals at each step, was designed for a threat environment that no longer exists. The attacks have changed. The workflows largely have not.</p>
+            <p>Security information and event management platforms, SIEMs, were the original answer to this problem. Aggregate everything, correlate it, surface the signals that matter. The idea was sound. The execution has struggled to keep pace. SIEMs are extraordinarily good at collecting data. They are considerably less good at doing anything with it in the time window that modern attacks require. Roughly 40% of enterprise alerts never get investigated at all. The data is there. The capacity to act on it is not.</p>
+            <p>SIM augmentation is where this conversation is heading now. Rather than replacing the SIEM entirely, the emerging approach layers intelligence and automation on top of existing data infrastructure, enriching signals in real time, correlating across sources the SIEM can see but not connect quickly enough, and triggering response actions without waiting for a human to approve each step. The third wave of security data platforms is being built around this idea: that the gap between what the data knows and what the organization does about it needs to close in seconds, not hours.</p>
+
+            <div class="article-break" aria-hidden="true"><span></span></div>
+
+            <p>West Pharmaceutical Services found out what that gap costs on the morning of May 4, 2026.</p>
+            <p>West detected an intrusion on May 4 and disclosed it publicly three days later. The company confirmed that an unauthorized party had exfiltrated data and encrypted certain systems, forcing West to take systems offline globally for containment. The disruption reached across its pharmaceutical packaging and drug delivery supply chain. West makes the specialized containers, closures, and delivery systems that pharmaceutical manufacturers depend on to get drugs from production to patient. When its systems went dark, the ripple effects were not limited to a single company. They touched a supply chain that underpins drug delivery for some of the largest pharmaceutical operations in the world.</p>
+            <p>The full scope of the incident is still being established. What is already clear is the pattern: an attacker who was inside the environment long enough to stage an exfiltration and deploy encryption across global systems before containment began. Unit 42's 2026 Global Incident Response Report noted that the most damaging outcomes in incidents occur not at initial compromise but during subsequent data access, staging, and exfiltration, and that what happens in the first minutes after initial access can determine whether an incident becomes a breach. At West, by the time containment was underway, the window the attacker needed had already closed in their favor.</p>
+            <p>This is what slow response actually looks like at scale. Not a dramatic failure of a single tool. A series of ordinary delays, each one reasonable in isolation, that together add up to an attacker with enough time to finish the job.</p>
+
+            <div class="article-break" aria-hidden="true"><span></span></div>
+
+            <p>IceGuard is a company we are paying close attention to at Lockstep, and the West breach is a useful frame for understanding why.</p>
+            <p>IceGuard is a third-wave security data platform, built around the idea that the intelligence gap between what security environments generate and what organizations can act on in real time is the core unsolved problem in enterprise defense. The company is early and operating in stealth, backed alongside Khosla Ventures, which brings the kind of deep technical conviction this category requires. The platform is built around SIM augmentation and security orchestration and response, with an emphasis on instant, automated action rather than the escalate-and-wait model that characterized earlier generations of security tooling.</p>
+            <p>What that means in practice is a system designed to compress the window between signal and response to something that operates in seconds rather than minutes or hours. When a threat materializes in a modern environment, the data about it exists almost immediately. The problem is never the data. The problem is everything that happens between the data arriving and an action being taken: the enrichment, the correlation, the triage, the human review, the approval, the response. IceGuard is building toward collapsing that chain. Security data stops being something that gets reviewed later and becomes something the system acts on now, with the intelligence to distinguish real threats from noise and the automation to respond before the attacker's window closes.</p>
+            <p>A January 2026 analysis of 630 incidents found that managed detection and response environments reduced BEC dwell time from 24 days to under 24 minutes, a 99.9% reduction, and hours of analyst work per incident dropped from 19 to 2. The math on instant response is not subtle. The faster the containment, the smaller the blast radius, and the smaller the blast radius, the lower the cost. IBM's 2025 Cost of a Data Breach report found that organizations using extensive AI and security automation save roughly $1.76 million per breach and shorten the breach lifecycle by about 108 days compared to those without.</p>
+            <p>IceGuard is early, and the path from stealth to enterprise trust in this category is not a short one. But the problem it is addressing is not speculative. The West breach is one data point. The 48-minute exfiltration window is another. The direction is clear, and the organizations that figure out how to act on their own data in real time will be in a materially different position than those still routing alerts through a human queue.</p>
+
+            <div class="article-break" aria-hidden="true"><span></span></div>
+
+            <p>In conclusion, the security data problem is not a collection problem. Most organizations have more than enough signals. The gap is between what the data knows and how fast an organization can act on it, and that gap is where breaches happen. The shift toward SIM augmentation and instant, automated response is an attempt to close it before attackers can exploit it. That is the thesis IceGuard is building around, and in our view, it is the right one for this moment.</p>
+          </article>
+
+          <aside class="sources" aria-labelledby="sources-title">
+            <h2 class="sources-title" id="sources-title">Sources</h2>
+            <ol class="source-list">
+              <li><a href="https://www.ibm.com/think/x-force/2025-cost-of-a-data-breach-navigating-ai" target="_blank" rel="noreferrer" data-domain="ibm.com">2025 Cost of a Data Breach: Navigating AI</a></li>
+              <li><a href="https://www-api.ibm.com/adobe/assets/urn:aaid:aem:607b9590-38e0-4c91-b433-aa8a17f5b5e8/original/as/cost-of-a-data-breach-2025-full-report.pdf" target="_blank" rel="noreferrer" data-domain="ibm.com">Cost of a Data Breach 2025 Full Report</a></li>
+              <li><a href="https://cnicsolutions.com/statistics/data-breaches-research/average-cost-of-a-data-breach-statistics-2026/" target="_blank" rel="noreferrer" data-domain="cnicsolutions.com">Average Cost of a Data Breach Statistics 2026</a></li>
+            </ol>
+          </aside>
+        </div>
+      </main>
+
+      <footer class="site-footer"><p>Independent cybersecurity analysis from Lockstep Ventures.</p><span>© 2026 BreachWatch</span></footer>
+    </div>
+  </body>
+</html>
